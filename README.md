@@ -1,6 +1,7 @@
 # rag-minimo
 
 [![CI](https://github.com/M2-Labor/snippet_rag-minimo/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_rag-minimo/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-8%20passed-brightgreen)
 
 RAG mínimo offline: divide documentos em chunks com overlap, indexa por
 sobreposição de termos, recupera os trechos mais relevantes e monta o prompt
